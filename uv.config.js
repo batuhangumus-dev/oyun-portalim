@@ -1,10 +1,13 @@
+const cdn = 'https://' + 'cdn.jsdelivr.net/npm/@titaniumnetwork-dev/ultraviolet@2.0.0/dist/';
+const bareUrl = 'https://' + 'bare-motor.batuhan-gumus.workers.dev/';
+
 self.__uv$config = {
   prefix: '/service/',
-  bare: 'https://workers.dev',
+  bare: bareUrl,
   encodeUrl: Ultraviolet.codec.xor.encode,
   decodeUrl: Ultraviolet.codec.xor.decode,
-  handler: 'https://jsdelivr.net',
-  bundle: 'https://jsdelivr.net',
+  handler: cdn + 'uv.handler.js',
+  bundle: cdn + 'uv.bundle.js',
   config: '/uv.config.js',
-  sw: 'https://jsdelivr.net',
+  sw: cdn + 'uv.sw.js',
 };
